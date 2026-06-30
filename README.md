@@ -1,53 +1,74 @@
-# ¡Hola! 👋 Soy Gabriel
+# 👋 ¡Hola! Soy Gabriel
 
-Desarrollador Full Stack especializado en crear aplicaciones web modernas, productos impulsados por IA y automatizaciones inteligentes.
+### Desarrollador Full Stack | IA | Automatización
 
-Me apasiona construir software útil, escalable y bien diseñado, combinando tecnología, experiencia de usuario e inteligencia artificial para resolver problemas reales.
+Construyo aplicaciones web modernas, productos impulsados por inteligencia artificial y automatizaciones que ayudan a resolver problemas reales.
 
-## 🚀 Actualmente
+Mi objetivo es desarrollar software **simple, escalable y de alta calidad**, combinando buenas prácticas de ingeniería, experiencia de usuario e IA.
 
-* Desarrollando aplicaciones Full Stack.
-* Creando agentes de IA y automatizaciones.
-* Integrando modelos de lenguaje (LLMs) en productos reales.
-* Construyendo soluciones SaaS.
+---
 
-## 🛠️ Tecnologías
+## 🚀 En lo que estoy trabajando
 
-### Frontend
+* 🤖 Desarrollo de agentes de IA.
+* ⚡ Automatización de procesos con IA.
+* 🌐 Aplicaciones Full Stack.
+* 🧠 Integración de modelos de lenguaje (LLMs).
+* 🚀 Desarrollo de productos SaaS.
 
-* Next.js
-* React
-* TypeScript
-* Tailwind CSS
+---
 
-### Backend
+## 🛠️ Stack Tecnológico
 
-* Node.js
-* Express
-* Convex
-* PostgreSQL
-* Firebase
+### 💻 Frontend
 
-### IA y Automatización
+<p>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind" />
+</p>
+
+### ⚙️ Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,firebase,docker" />
+</p>
+
+### 🤖 IA y Automatización
 
 * OpenAI API
-* Agentes de IA
-* Prompt Engineering
-* n8n
 * LangChain
+* n8n
+* Prompt Engineering
+* AI Agents
 
-### Herramientas
+---
 
-* Git
-* GitHub
-* Docker
-* Vercel
-* Figma
+## 💡 Mi filosofía
 
-## 💡 Mi enfoque
+> Creo que la mejor tecnología es la que simplifica el trabajo de las personas.
 
-Disfruto crear productos simples, rápidos y escalables. Creo que la tecnología debe facilitar el trabajo de las personas, por eso busco desarrollar soluciones que automaticen procesos y generen impacto real.
+Disfruto diseñar soluciones que sean:
+
+* ✨ Simples de utilizar.
+* 🚀 Escalables.
+* 🔒 Robustas.
+* 🤖 Potenciadas por inteligencia artificial.
+
+---
+
+## 📈 GitHub
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=github_dark&hide_border=true" />
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=TU_USUARIO&theme=github-dark&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=github_dark&hide_border=true" />
+</p>
+
+---
 
 ## 📫 Contacto
 
-Siempre estoy abierto a colaborar en proyectos, intercambiar ideas o trabajar en nuevos desafíos relacionados con desarrollo web e inteligencia artificial.
+Siempre estoy abierto a colaborar en nuevos proyectos, compartir ideas o participar en desafíos relacionados con desarrollo Full Stack, inteligencia artificial y automatización.
+
