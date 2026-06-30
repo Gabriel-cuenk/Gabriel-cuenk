@@ -12,9 +12,9 @@ Mi objetivo es desarrollar software **simple, escalable y de alta calidad**, com
 
 🎓 **Estudiante avanzado de Ingeniería en Sistemas de Información**
 
-💻 **Desarrollador Full Stack** enfocado en productos digitales, inteligencia artificial y automatización.
+💻 **Desarrollador Full Stack** enfocado en productos digitales, inteligencia artificial y resolución de problemas.
 
-🚀 **Co-fundador de Vanta Soluciones**, donde desarrollamos software a medida, aplicaciones web y soluciones impulsadas por IA.
+🚀 **Co-fundador de Vanta Soluciones**.
 
 🌐 **Conocé nuestro trabajo → https://vantasoluciones.com**
 
@@ -23,11 +23,11 @@ Mi objetivo es desarrollar software **simple, escalable y de alta calidad**, com
 ## 🤝 Conectemos
 
 <p>
-  <a href="https://www.linkedin.com/in/TU-LINKEDIN">
+  <a href="https://www.linkedin.com/in/Gabriel-cuenk">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 
-  <a href="mailto:TUEMAIL@gmail.com">
+  <a href="mailto:cuencag95@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 
@@ -84,15 +84,4 @@ Disfruto diseñar soluciones que sean:
 * 🤖 Impulsadas por inteligencia artificial.
 
 ---
-
-## 📈 GitHub
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=github_dark&hide_border=true"/>
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=TU_USUARIO&theme=github-dark&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=github_dark&hide_border=true"/>
-</p>
 
