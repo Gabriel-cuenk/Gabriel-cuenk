@@ -1,16 +1,53 @@
-## Hi there 👋
+# ¡Hola! 👋 Soy Gabriel
 
-<!--
-**Gabriel-cuenk/Gabriel-cuenk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador Full Stack especializado en crear aplicaciones web modernas, productos impulsados por IA y automatizaciones inteligentes.
 
-Here are some ideas to get you started:
+Me apasiona construir software útil, escalable y bien diseñado, combinando tecnología, experiencia de usuario e inteligencia artificial para resolver problemas reales.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Actualmente
+
+* Desarrollando aplicaciones Full Stack.
+* Creando agentes de IA y automatizaciones.
+* Integrando modelos de lenguaje (LLMs) en productos reales.
+* Construyendo soluciones SaaS.
+
+## 🛠️ Tecnologías
+
+### Frontend
+
+* Next.js
+* React
+* TypeScript
+* Tailwind CSS
+
+### Backend
+
+* Node.js
+* Express
+* Convex
+* PostgreSQL
+* Firebase
+
+### IA y Automatización
+
+* OpenAI API
+* Agentes de IA
+* Prompt Engineering
+* n8n
+* LangChain
+
+### Herramientas
+
+* Git
+* GitHub
+* Docker
+* Vercel
+* Figma
+
+## 💡 Mi enfoque
+
+Disfruto crear productos simples, rápidos y escalables. Creo que la tecnología debe facilitar el trabajo de las personas, por eso busco desarrollar soluciones que automaticen procesos y generen impacto real.
+
+## 📫 Contacto
+
+Siempre estoy abierto a colaborar en proyectos, intercambiar ideas o trabajar en nuevos desafíos relacionados con desarrollo web e inteligencia artificial.
