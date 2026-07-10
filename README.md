@@ -1,6 +1,6 @@
 # 👋 ¡Hola! Soy Gabriel
 
-### Desarrollador Full Stack | IA | Automatización
+### Desarrollador De Sotware
 
 Construyo aplicaciones web modernas, productos impulsados por inteligencia artificial y automatizaciones que ayudan a resolver problemas reales.
 
